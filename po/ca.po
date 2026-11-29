@@ -1,0 +1,406 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the manapak package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# Robert Antoni Buj i Gelonch <rbuj@fedoraproject.org>, 2026
+# Davidmp <medipas@gmail.com>, 2026
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: manapak 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 10:34+0100\n"
+"PO-Revision-Date: 2026-11-21 16:57+0000\n"
+"Last-Translator: Davidmp <medipas@gmail.com>, 2026\n"
+"Language-Team: Catalan (https://app.transifex.com/MageiaLinux/teams/9361/"
+"ca/)\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: manapak/__init__.py:31 manapak/ui.py:71
+msgid "manapak - Flatpak updates"
+msgstr "manapak - Actualitzacions de Flatpak"
+
+#: manapak/__init__.py:33
+msgid ""
+"Desktop tool to check and apply Flatpak updates via the Flatpak Python API."
+msgstr ""
+"Eina d'escriptori per comprovar i aplicar actualitzacions de Flatpak "
+"mitjançant l'API de Python de Flatpak."
+
+#: manapak/__init__.py:34
+msgid "Manage Flatpak updates through the Flatpak Python API."
+msgstr ""
+"Gestioneu les actualitzacions de Flatpak mitjançant l'API de Python de "
+"Flatpak."
+
+#: manapak/app.py:105
+msgid "Developers"
+msgstr "Desenvolupadors"
+
+#: manapak/app.py:111
+msgid "Project Links"
+msgstr "Enllaços de projectes"
+
+#: manapak/app.py:116 manapak/ui.py:377
+msgid "Runtime"
+msgstr "Versió d'execució"
+
+#: manapak/app.py:135
+msgid "Enable console logging."
+msgstr "Habilita el registre a la consola."
+
+#: manapak/app.py:136
+msgid "Write log entries to PATHNAME instead of the console."
+msgstr "Escriu les entrades de registre a PATHNAME en lloc de la consola."
+
+#: manapak/app.py:137
+msgid "Enable debug logging."
+msgstr "Habilita el registre de depuració."
+
+#: manapak/app.py:138
+msgid "Use Flatpak user installation instead of system installation."
+msgstr ""
+"Usa la instal·lació d'usuari de Flatpak en lloc de la instal·lació del "
+"sistema."
+
+#: manapak/app.py:163
+msgid "Unable to start manapak"
+msgstr "No s'ha pogut iniciar el manapak."
+
+#: manapak/app.py:165
+#, python-format
+msgid ""
+"The application could not be started safely.\n"
+"Details: %s"
+msgstr ""
+"No s'ha pogut iniciar l'aplicació de manera segura.\n"
+"Detalls: %s"
+
+#: manapak/helpinfo.py:28
+msgid "Go to index"
+msgstr "Ves a l'índex"
+
+#: manapak/helpinfo.py:32 manapak/helpinfo.py:48
+msgid "Checking for updates"
+msgstr "Es comprova si hi ha actualitzacions"
+
+#: manapak/helpinfo.py:33 manapak/helpinfo.py:57
+msgid "Updating applications"
+msgstr "Actualització d'aplicacions"
+
+#: manapak/helpinfo.py:34 manapak/helpinfo.py:67 manapak/ui.py:40
+msgid "Application information"
+msgstr "Informació de l'aplicació"
+
+#: manapak/helpinfo.py:35 manapak/helpinfo.py:76
+msgid "Privileges and installation scopes"
+msgstr "Privilegis i àmbits d'instal·lació"
+
+#: manapak/helpinfo.py:42
+msgid ""
+"manapak inspects and updates Flatpak applications through "
+"gi.repository.Flatpak. It does not execute Flatpak CLI commands."
+msgstr ""
+"El manapak inspecciona i actualitza les aplicacions de Flatpak mitjançant "
+"gi.repository.Flatpak. No executa ordres de la línia d'ordres de Flatpak."
+
+#: manapak/helpinfo.py:50
+msgid ""
+"At startup manapak loads installed applications and asks Flatpak for "
+"available updates. Use Check Updates to refresh the catalog. The View "
+"selector switches between updates and all installed apps."
+msgstr ""
+"En iniciar-se, el manapak carrega les aplicacions instal·lades i consulta a "
+"Flatpak les actualitzacions disponibles. Useu la funció de comprovar si hi "
+"ha actualitzacions per actualitzar el catàleg. El selector de visualització "
+"permet alternar entre les actualitzacions i totes les aplicacions "
+"instal·lades."
+
+#: manapak/helpinfo.py:59
+msgid ""
+"Update All applies every available application update. A single application "
+"can be updated from the table context menu. Progress and status messages are "
+"handled in the background without blocking the main interface."
+msgstr ""
+"La funció d'actualitzar-ho tot aplica totes les actualitzacions "
+"d'aplicacions disponibles. Es pot actualitzar una aplicació concreta des del "
+"menú contextual de la taula. El progrés i els missatges d'estat es gestionen "
+"en segon pla, sense blocar la interfície principal."
+
+#: manapak/helpinfo.py:69
+msgid ""
+"Open an application's context menu and choose Information to inspect its "
+"origin, architecture, branch, runtime, SDK, base application, installed "
+"commit and available commit."
+msgstr ""
+"Obriu el menú contextual d'una aplicació i trieu Informació per inspeccionar-"
+"ne l'origen, l'arquitectura, la branca, l'entorn d'execució, l'SDK, "
+"l'aplicació de base, la modificació instal·lada i la disponible."
+
+#: manapak/helpinfo.py:78
+msgid ""
+"User and system Flatpak installations are inspected. System changes are "
+"authorized by the operating system's Flatpak and Polkit integration. manapak "
+"never invokes sudo or pkexec."
+msgstr ""
+"S'analitzen les instal·lacions de Flatpak, tant les d'usuari com les del "
+"sistema. Els canvis al sistema estan autoritzats mitjançant la integració de "
+"Flatpak i Polkit al sistema operatiu. El manapak no invoca mai sudo ni "
+"pkexec."
+
+#: manapak/ui.py:56 manapak/ui.py:171
+msgid "&Close"
+msgstr "Tan&ca"
+
+#: manapak/ui.py:57
+msgid "Close only the information dialog and return to manapak."
+msgstr "Tanqueu només el diàleg d'informació i torneu al manapak."
+
+#: manapak/ui.py:111
+msgid "View"
+msgstr "Mostra"
+
+#: manapak/ui.py:117
+msgid "Only updates"
+msgstr "Només actualitzacions"
+
+#: manapak/ui.py:118 manapak/ui.py:433
+msgid "All applications"
+msgstr "Totes les aplicacions"
+
+#: manapak/ui.py:121
+msgid ""
+"Choose whether to show only applications with updates or the full installed "
+"catalog."
+msgstr ""
+"Trieu si voleu mostrar només les aplicacions amb actualitzacions o el "
+"catàleg complet de les aplicacions instal·lades."
+
+#: manapak/ui.py:127
+msgid "App ID"
+msgstr "ID de l'aplicació"
+
+#: manapak/ui.py:128
+msgid "Ref type"
+msgstr "Tipus de referència"
+
+#: manapak/ui.py:129
+msgid "Current Version"
+msgstr "Versió actual"
+
+#: manapak/ui.py:130 manapak/ui.py:374
+msgid "Branch"
+msgstr "Branca"
+
+#: manapak/ui.py:131
+msgid "Scope"
+msgstr "Abast"
+
+#: manapak/ui.py:132
+msgid "Partial"
+msgstr "Parcial"
+
+#: manapak/ui.py:133 manapak/ui.py:382
+msgid "Update available"
+msgstr "Actualització disponible"
+
+#: manapak/ui.py:145 manapak/ui.py:349 manapak/ui.py:452
+msgid "Idle"
+msgstr "Inactiu"
+
+#: manapak/ui.py:146
+msgid "Operation progress"
+msgstr "Progrés de l'operació"
+
+#: manapak/ui.py:153
+msgid "Operation log"
+msgstr "Registre de l'operació"
+
+#: manapak/ui.py:162
+msgid "&Help"
+msgstr "A&juda"
+
+#: manapak/ui.py:163
+msgid "Open usage, update and privilege documentation."
+msgstr "Obre la documentació sobre l'ús, l'actualització i els privilegis."
+
+#: manapak/ui.py:164
+msgid "&About"
+msgstr "Quant &a"
+
+#: manapak/ui.py:165
+msgid "Show application version, license and project information."
+msgstr ""
+"Mostra la versió de l'aplicació, la llicència i la informació del projecte."
+
+#: manapak/ui.py:166
+msgid "Check &Updates"
+msgstr "Comprova si hi ha act&ualitzacions"
+
+#: manapak/ui.py:167
+msgid "Refresh the update catalog from Flatpak remotes."
+msgstr ""
+"Actualitza el catàleg d'actualitzacions des dels repositoris de Flatpak."
+
+#: manapak/ui.py:168
+msgid "Update &All"
+msgstr "&Actualitza-ho tot"
+
+#: manapak/ui.py:169
+msgid "Update all applications that are currently marked as updatable."
+msgstr ""
+"Actualitza totes les aplicacions que actualment estan marcades com a "
+"actualitzables."
+
+#: manapak/ui.py:172
+msgid "Close the application. Background threads are stopped gracefully."
+msgstr ""
+"Tanqueu l'aplicació. Els fils en segon pla s'aturen de manera ordenada."
+
+#: manapak/ui.py:182
+msgid "Application started. Loading Flatpak updates..."
+msgstr ""
+"S'ha iniciat l'aplicació. Es carreguen les actualitzacions de Flatpak..."
+
+#: manapak/ui.py:198
+msgid "Unable to open Help. See the application log for details."
+msgstr ""
+"No s'ha pogut obrir l'ajuda. Consulteu el registre de l'aplicació per "
+"obtenir-ne més detalls."
+
+#: manapak/ui.py:208
+msgid "Unable to open About. See the application log for details."
+msgstr ""
+"No s'ha pogut obrir la informació. Consulteu el registre de l'aplicació per "
+"a més detalls."
+
+#: manapak/ui.py:213
+msgid "No updates available"
+msgstr "No hi ha particions disponibles."
+
+#: manapak/ui.py:213
+msgid "There are no applications with updates available right now."
+msgstr "Ara no hi ha cap aplicació amb actualitzacions disponibles."
+
+#: manapak/ui.py:236
+msgid "No update for selected app"
+msgstr "Cap actualització per a l'aplicació seleccionada"
+
+#: manapak/ui.py:236
+msgid "The selected application has no available update."
+msgstr "L'aplicació seleccionada no té cap actualització disponible."
+
+#: manapak/ui.py:291
+#, python-format
+msgid "Available updates: %(count)d"
+msgstr "Actualitzacions disponibles: %(count)d"
+
+#: manapak/ui.py:299
+#, python-format
+msgid "Updating %(app)s..."
+msgstr "S'actualitza %(app)s..."
+
+#: manapak/ui.py:306
+#, python-format
+msgid "Update completed for %(app)s."
+msgstr "Actualització completada per a %(app)s."
+
+#: manapak/ui.py:307
+msgid "Refreshing updates list..."
+msgstr "S'actualitza la llista d'actualitzacions..."
+
+#: manapak/ui.py:331
+msgid "No updates available."
+msgstr "No hi ha actualitzacions disponibles."
+
+#: manapak/ui.py:333
+msgid "Unknown error"
+msgstr "Error desconegut"
+
+#: manapak/ui.py:334
+#, python-format
+msgid "Error: %(error)s"
+msgstr "Error: %(error)s"
+
+#: manapak/ui.py:335
+msgid "Error"
+msgstr "Error"
+
+#: manapak/ui.py:336
+msgid "Flatpak error"
+msgstr "Error de Flatpak"
+
+#: manapak/ui.py:349
+msgid "Ready"
+msgstr "A punt"
+
+#: manapak/ui.py:360
+msgid "Update"
+msgstr "Actualitza"
+
+#: manapak/ui.py:361
+msgid "Information"
+msgstr "Informació"
+
+#: manapak/ui.py:372
+msgid "Application"
+msgstr "Aplicació"
+
+#: manapak/ui.py:373
+msgid "Installed version"
+msgstr "Versió instal·lada"
+
+#: manapak/ui.py:375
+msgid "Architecture"
+msgstr "Arquitectura"
+
+#: manapak/ui.py:376
+msgid "Origin"
+msgstr "Origen"
+
+#: manapak/ui.py:378
+msgid "SDK"
+msgstr "SDK"
+
+#: manapak/ui.py:379
+msgid "Base app"
+msgstr "Aplicació de base"
+
+#: manapak/ui.py:380
+msgid "Installed commit"
+msgstr "Modificació instal·lada"
+
+#: manapak/ui.py:381
+msgid "Available commit"
+msgstr "Modificació disponible"
+
+#: manapak/ui.py:382 manapak/ui.py:400 manapak/ui.py:423
+msgid "No"
+msgstr "No"
+
+#: manapak/ui.py:382 manapak/ui.py:400 manapak/ui.py:423
+msgid "Yes"
+msgstr "Sí"
+
+#: manapak/ui.py:458 manapak/ui.py:466
+msgid "manapak error"
+msgstr "Error del manapak"
+
+#: share/applications/org.mageia.manapak.desktop:3
+msgid "ManaTools manapak"
+msgstr "ManaTools manapak"
+
+#: share/applications/org.mageia.manapak.desktop:5
+msgid "Manage Flatpak application updates"
+msgstr "Gestioneu les actualitzacions de les aplicacions de Flatpak"
+
+#: share/applications/org.mageia.manapak.desktop:11
+msgid "flatpak;updates;packages;manatools;"
+msgstr "flatpak;actualitzacions;paquets;manatools;"
