@@ -9,17 +9,17 @@ msgstr ""
 "Project-Id-Version: manapak 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-28 10:34+0100\n"
-"PO-Revision-Date: 2026-11-22 10:33+0200\n"
+"PO-Revision-Date: 2026-11-29 10:24+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != "
-"11 ? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % "
-"100 > 14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || "
-"(n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != 11 "
+"? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > "
+"14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || (n % 100"
+" >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Generator: Lokalize 25.12.1\n"
 
 #: manapak/__init__.py:31 manapak/ui.py:71
@@ -187,7 +187,7 @@ msgstr "Ід. програми"
 
 #: manapak/ui.py:128
 msgid "Ref type"
-msgstr ""
+msgstr "Тип посилання"
 
 #: manapak/ui.py:129
 msgid "Current Version"
@@ -199,11 +199,11 @@ msgstr "Гілка"
 
 #: manapak/ui.py:131
 msgid "Scope"
-msgstr ""
+msgstr "Область"
 
 #: manapak/ui.py:132
 msgid "Partial"
-msgstr ""
+msgstr "Часткове"
 
 #: manapak/ui.py:133 manapak/ui.py:382
 msgid "Update available"
@@ -395,4 +395,5 @@ msgstr "Керування оновленнями програм у Flatpak"
 
 #: share/applications/org.mageia.manapak.desktop:11
 msgid "flatpak;updates;packages;manatools;"
-msgstr "flatpak;updates;packages;manatools;флетпак;оновлення;пакунки;манатулс;"
+msgstr ""
+"flatpak;updates;packages;manatools;флетпак;оновлення;пакунки;манатулс;"
