@@ -189,7 +189,7 @@ msgstr "Αναγνωριστικό εφαρμογής"
 
 #: manapak/ui.py:128
 msgid "Ref type"
-msgstr ""
+msgstr "Τύπος αναφοράς"
 
 #: manapak/ui.py:129
 msgid "Current Version"
@@ -201,11 +201,11 @@ msgstr "Κλάδος"
 
 #: manapak/ui.py:131
 msgid "Scope"
-msgstr ""
+msgstr "Επίπεδο εγκατάστασης"
 
 #: manapak/ui.py:132
 msgid "Partial"
-msgstr ""
+msgstr "Μερική εγκατάσταση"
 
 #: manapak/ui.py:133 manapak/ui.py:382
 msgid "Update available"
