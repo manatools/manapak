@@ -1,0 +1,404 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the manapak package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# Translators:
+# Dennis Holierhoek <dennis.hh@hotmail.com>, 2026
+# dragnadh, 2026
+# Yuri Chornoivan <yurchor@ukr.net>, 2026
+# Marcel Pol <marcel@timelord.nl>, 2026
+# Marja van Waes, 2026
+# Marc Laan, 2026
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: manapak 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-28 10:34+0100\n"
+"PO-Revision-Date: 2026-11-21 16:57+0000\n"
+"Last-Translator: Marc Laan, 2026\n"
+"Language-Team: Dutch (https://app.transifex.com/MageiaLinux/teams/9361/nl/)\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: manapak/__init__.py:31 manapak/ui.py:71
+msgid "manapak - Flatpak updates"
+msgstr "manapak - Flatpak vernieuwingen"
+
+#: manapak/__init__.py:33
+msgid ""
+"Desktop tool to check and apply Flatpak updates via the Flatpak Python API."
+msgstr ""
+"Desktop-gereedschap om Flatpak herzieningen te controleren en toe te passen "
+"via de Flatpak Python API."
+
+#: manapak/__init__.py:34
+msgid "Manage Flatpak updates through the Flatpak Python API."
+msgstr "Beheer Flatpak-herzieningen via de Flatpak Python API."
+
+#: manapak/app.py:105
+msgid "Developers"
+msgstr "Ontwikkelaars"
+
+#: manapak/app.py:111
+msgid "Project Links"
+msgstr "Project-links"
+
+#: manapak/app.py:116 manapak/ui.py:377
+msgid "Runtime"
+msgstr "Runtime"
+
+#: manapak/app.py:135
+msgid "Enable console logging."
+msgstr "Logboekregistratie voor console inschakelen."
+
+#: manapak/app.py:136
+msgid "Write log entries to PATHNAME instead of the console."
+msgstr "Schrijf logvermeldingen naar PADNAAM, in plaats van naar de console. "
+
+#: manapak/app.py:137
+msgid "Enable debug logging."
+msgstr "Schakel het logboek in voor fout-opsporing."
+
+#: manapak/app.py:138
+msgid "Use Flatpak user installation instead of system installation."
+msgstr ""
+"Gebruik de gebruikersinstallatie van Flatpak, in plaats van de  systeem-"
+"installatie."
+
+#: manapak/app.py:163
+msgid "Unable to start manapak"
+msgstr "Niet in staat manapak te starten"
+
+#: manapak/app.py:165
+#, python-format
+msgid ""
+"The application could not be started safely.\n"
+"Details: %s"
+msgstr ""
+"Het programma kon niet veilig worden gestart.\n"
+"Details: %s"
+
+#: manapak/helpinfo.py:28
+msgid "Go to index"
+msgstr "Ga naar index"
+
+#: manapak/helpinfo.py:32 manapak/helpinfo.py:48
+msgid "Checking for updates"
+msgstr "Controleren op herzieningen"
+
+#: manapak/helpinfo.py:33 manapak/helpinfo.py:57
+msgid "Updating applications"
+msgstr "Verversen van programma's"
+
+#: manapak/helpinfo.py:34 manapak/helpinfo.py:67 manapak/ui.py:40
+msgid "Application information"
+msgstr "Programma-informatie"
+
+#: manapak/helpinfo.py:35 manapak/helpinfo.py:76
+msgid "Privileges and installation scopes"
+msgstr "Voorrechten en installatieomvang"
+
+#: manapak/helpinfo.py:42
+msgid ""
+"manapak inspects and updates Flatpak applications through "
+"gi.repository.Flatpak. It does not execute Flatpak CLI commands."
+msgstr ""
+"manapak inspecteert en actualiseert Flatpak-applicaties via "
+"gi.repository.Flatpak. Het voert geen Flatpak CLI-commando's uit. \n"
+" \n"
+" \n"
+" \n"
+" \n"
+" \n"
+" "
+
+#: manapak/helpinfo.py:50
+msgid ""
+"At startup manapak loads installed applications and asks Flatpak for "
+"available updates. Use Check Updates to refresh the catalog. The View "
+"selector switches between updates and all installed apps."
+msgstr ""
+"Bij het opstarten laadt manapak de geïnstalleerde programma's en vraagt ​​"
+"Flatpak om beschikbare herzieningen. Gebruik 'Controleren op updates' om de "
+"catalogus te vernieuwen. Met de weergavekiezer kunt u schakelen tussen "
+"updates en alle geïnstalleerde apps."
+
+#: manapak/helpinfo.py:59
+msgid ""
+"Update All applies every available application update. A single application "
+"can be updated from the table context menu. Progress and status messages are "
+"handled in the background without blocking the main interface."
+msgstr ""
+"'Alles bijwerken' voert alle beschikbare programma-herzieningen uit. Een "
+"individueel programma kan worden bijgewerkt via het contextmenu van de "
+"tabel. Voortgangs- en statusmeldingen worden op de achtergrond verwerkt, "
+"zonder de hoofdinterface te blokkeren."
+
+#: manapak/helpinfo.py:69
+msgid ""
+"Open an application's context menu and choose Information to inspect its "
+"origin, architecture, branch, runtime, SDK, base application, installed "
+"commit and available commit."
+msgstr ""
+"Open het contextmenu van een programma en kies 'Informatie' om de herkomst, "
+"architectuur, branch, runtime, SDK, basisapplicatie, geïnstalleerde commit "
+"en beschikbare commit ervan te bekijken."
+
+#: manapak/helpinfo.py:78
+msgid ""
+"User and system Flatpak installations are inspected. System changes are "
+"authorized by the operating system's Flatpak and Polkit integration. manapak "
+"never invokes sudo or pkexec."
+msgstr ""
+"Gebruiker en systeem Flatpak-installaties worden geïnspecteerd. "
+"Systeemwijzigingen worden geautoriseerd door de Flatpak- en Polkit-"
+"integratie van het besturingssysteem. manapak roept nooit sudo of pkexec aan."
+
+#: manapak/ui.py:56 manapak/ui.py:171
+msgid "&Close"
+msgstr "&Sluiten"
+
+#: manapak/ui.py:57
+msgid "Close only the information dialog and return to manapak."
+msgstr "Sluit alleen het informatie-dialoogvenster en keer terug naar manapak."
+
+#: manapak/ui.py:111
+msgid "View"
+msgstr "View"
+
+#: manapak/ui.py:117
+msgid "Only updates"
+msgstr "Alleen herzieningen"
+
+#: manapak/ui.py:118 manapak/ui.py:433
+msgid "All applications"
+msgstr "Alle programma's"
+
+#: manapak/ui.py:121
+msgid ""
+"Choose whether to show only applications with updates or the full installed "
+"catalog."
+msgstr ""
+"Kies of u alleen programma's met herzieningen wilt weergeven, of de "
+"volledige catalogus met geïnstalleerde programma's."
+
+#: manapak/ui.py:127
+msgid "App ID"
+msgstr "App-ID"
+
+#: manapak/ui.py:128
+msgid "Ref type"
+msgstr "Ref type"
+
+#: manapak/ui.py:129
+msgid "Current Version"
+msgstr "Huidige Versie"
+
+#: manapak/ui.py:130 manapak/ui.py:374
+msgid "Branch"
+msgstr "Branch"
+
+#: manapak/ui.py:131
+msgid "Scope"
+msgstr "Domein"
+
+#: manapak/ui.py:132
+msgid "Partial"
+msgstr "Gedeeltelijk"
+
+#: manapak/ui.py:133 manapak/ui.py:382
+msgid "Update available"
+msgstr "Herziening beschikbaar"
+
+#: manapak/ui.py:145 manapak/ui.py:349 manapak/ui.py:452
+msgid "Idle"
+msgstr "Inactief"
+
+#: manapak/ui.py:146
+msgid "Operation progress"
+msgstr "Voortgang operatie"
+
+#: manapak/ui.py:153
+msgid "Operation log"
+msgstr "Voortgangs-logboek"
+
+#: manapak/ui.py:162
+msgid "&Help"
+msgstr "&Hulp"
+
+#: manapak/ui.py:163
+msgid "Open usage, update and privilege documentation."
+msgstr "Open de documentatie over gebruik, updates en privileges."
+
+#: manapak/ui.py:164
+msgid "&About"
+msgstr "Ove&r"
+
+#: manapak/ui.py:165
+msgid "Show application version, license and project information."
+msgstr "Toon programma-versie, licentie en project-informatie."
+
+#: manapak/ui.py:166
+msgid "Check &Updates"
+msgstr "Controleer op &Herzieningen"
+
+#: manapak/ui.py:167
+msgid "Refresh the update catalog from Flatpak remotes."
+msgstr "Ververs de herzieningen-catalogus vanuit Flatpak-bronnen."
+
+#: manapak/ui.py:168
+msgid "Update &All"
+msgstr "&Alles bijwerken"
+
+#: manapak/ui.py:169
+msgid "Update all applications that are currently marked as updatable."
+msgstr ""
+"Werk alle programma's bij die momenteel als bijwerkbaar zijn gemarkeerd."
+
+#: manapak/ui.py:172
+msgid "Close the application. Background threads are stopped gracefully."
+msgstr ""
+"Sluit het programma. Achtergrond-threads worden op gecontroleerde wijze "
+"beëindigd."
+
+#: manapak/ui.py:182
+msgid "Application started. Loading Flatpak updates..."
+msgstr "Programma gestart. Flatpak-herzieningen worden geladen..."
+
+#: manapak/ui.py:198
+msgid "Unable to open Help. See the application log for details."
+msgstr "Niet in staat Help te openen. Zie het programmalogboek voor details."
+
+#: manapak/ui.py:208
+msgid "Unable to open About. See the application log for details."
+msgstr "Niet in staat About te openen. Zie het programma-logboek voor details."
+
+#: manapak/ui.py:213
+msgid "No updates available"
+msgstr "Geen herzieningen beschikbaar"
+
+#: manapak/ui.py:213
+msgid "There are no applications with updates available right now."
+msgstr "Er zijn geen programma's met herzieningen beschikbaar op dit moment."
+
+#: manapak/ui.py:236
+msgid "No update for selected app"
+msgstr "Geen herziening beschikbaar voor de gekozen app"
+
+#: manapak/ui.py:236
+msgid "The selected application has no available update."
+msgstr "Het gekozen programma heeft geen beschikbare herziening."
+
+#: manapak/ui.py:291
+#, python-format
+msgid "Available updates: %(count)d"
+msgstr "Beschikbare herzieningen: %(count)d"
+
+#: manapak/ui.py:299
+#, python-format
+msgid "Updating %(app)s..."
+msgstr "Bijwerken %(app)s..."
+
+#: manapak/ui.py:306
+#, python-format
+msgid "Update completed for %(app)s."
+msgstr "Herziening voltooid voor %(app)s."
+
+#: manapak/ui.py:307
+msgid "Refreshing updates list..."
+msgstr "De herzieningenlijst verversen..."
+
+#: manapak/ui.py:331
+msgid "No updates available."
+msgstr "Geen herzieningen beschikbaar."
+
+#: manapak/ui.py:333
+msgid "Unknown error"
+msgstr "Onbekende fout"
+
+#: manapak/ui.py:334
+#, python-format
+msgid "Error: %(error)s"
+msgstr "Fout: %(error)s"
+
+#: manapak/ui.py:335
+msgid "Error"
+msgstr "Fout"
+
+#: manapak/ui.py:336
+msgid "Flatpak error"
+msgstr "Flatpak-fout"
+
+#: manapak/ui.py:349
+msgid "Ready"
+msgstr "Klaar"
+
+#: manapak/ui.py:360
+msgid "Update"
+msgstr "Bijwerken"
+
+#: manapak/ui.py:361
+msgid "Information"
+msgstr "Informatie"
+
+#: manapak/ui.py:372
+msgid "Application"
+msgstr "Programma"
+
+#: manapak/ui.py:373
+msgid "Installed version"
+msgstr "Geïnstalleerde versie"
+
+#: manapak/ui.py:375
+msgid "Architecture"
+msgstr "Architectuur"
+
+#: manapak/ui.py:376
+msgid "Origin"
+msgstr "Oorsprong"
+
+#: manapak/ui.py:378
+msgid "SDK"
+msgstr "SDK"
+
+#: manapak/ui.py:379
+msgid "Base app"
+msgstr "Basis-app"
+
+#: manapak/ui.py:380
+msgid "Installed commit"
+msgstr "Geïnstalleerde commit"
+
+#: manapak/ui.py:381
+msgid "Available commit"
+msgstr "Beschikbare commit"
+
+#: manapak/ui.py:382 manapak/ui.py:400 manapak/ui.py:423
+msgid "No"
+msgstr "Nee"
+
+#: manapak/ui.py:382 manapak/ui.py:400 manapak/ui.py:423
+msgid "Yes"
+msgstr "Ja"
+
+#: manapak/ui.py:458 manapak/ui.py:466
+msgid "manapak error"
+msgstr "manapak-fout"
+
+#: share/applications/org.mageia.manapak.desktop:3
+msgid "ManaTools manapak"
+msgstr "ManaTools manapak"
+
+#: share/applications/org.mageia.manapak.desktop:5
+msgid "Manage Flatpak application updates"
+msgstr "Beheer Flatpak programma-herzieningen"
+
+#: share/applications/org.mageia.manapak.desktop:11
+msgid "flatpak;updates;packages;manatools;"
+msgstr "flatpak;updates;packages;manatools;"
