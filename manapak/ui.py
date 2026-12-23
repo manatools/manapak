@@ -293,19 +293,41 @@ class ManapakDialog(basedialog.BaseDialog):
         )
 
     def _worker_update_selected(self, app_ids: Iterable[str]):
-        for app_id in app_ids:
-            if self._stop_event.is_set():
-                return
-            self._queue.put({"type": "log", "message": _("Updating %(app)s...") % {"app": app_id}})
-            self._manager.update_app(
-                app_id,
-                status_callback=lambda phase, percent, message: self._queue.put(
-                    {"type": "progress", "phase": phase, "percent": percent, "message": message}
-                ),
-            )
-            self._queue.put({"type": "log", "message": _("Update completed for %(app)s.") % {"app": app_id}})
+        update_error = None
+        try:
+            for app_id in app_ids:
+                if self._stop_event.is_set():
+                    return
+                self._queue.put({"type": "log", "message": _("Updating %(app)s...") % {"app": app_id}})
+                self._manager.update_app(
+                    app_id,
+                    status_callback=lambda phase, percent, message: self._queue.put(
+                        {"type": "progress", "phase": phase, "percent": percent, "message": message}
+                    ),
+                )
+                self._queue.put({"type": "log", "message": _("Update completed for %(app)s.") % {"app": app_id}})
+        except Exception as exc:
+            update_error = exc
+
         self._queue.put({"type": "log", "message": _("Refreshing updates list...")})
-        self._worker_refresh_catalog()
+        try:
+            self._worker_refresh_catalog()
+        except Exception as refresh_error:
+            self._queue.put(
+                {
+                    "type": "catalog_unavailable",
+                    "message": _("The Flatpak catalog could not be refreshed; clearing possibly stale entries."),
+                }
+            )
+            if update_error is None:
+                raise
+            raise FlatpakAPIError(
+                _("Update failed: %(update)s. Refreshing the catalog also failed: %(refresh)s")
+                % {"update": update_error, "refresh": refresh_error}
+            ) from update_error
+
+        if update_error is not None:
+            raise update_error
 
     def _worker_load_app_details(self, app_id: str):
         details = self._manager.get_app_details(app_id)
@@ -329,6 +351,8 @@ class ManapakDialog(basedialog.BaseDialog):
                 self._append_log(item["message"])
                 if not self._update_rows:
                     self._append_log(_("No updates available."))
+            elif event_type == "catalog_unavailable":
+                self._invalidate_catalog(item["message"])
             elif event_type == "error":
                 message = item.get("message", _("Unknown error"))
                 self._append_log(_("Error: %(error)s") % {"error": message})
@@ -354,6 +378,13 @@ class ManapakDialog(basedialog.BaseDialog):
         self._current_rows = list(self._update_rows if self._show_updates_only else self._installed_rows)
         self._fill_table(self._current_rows)
         self._update_button_state()
+
+    def _invalidate_catalog(self, message: str):
+        self._installed_rows = []
+        self._update_rows = []
+        self._update_ids.clear()
+        self._apply_current_view()
+        self._append_log(message)
 
     def _build_context_menu(self):
         self._context_menu = MUI.YMenuItem("context", is_menu=True)

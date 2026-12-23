@@ -17,6 +17,10 @@ its system or user installation scope.
 When checking for updates, `manapak` refreshes remote metadata in the background
 before querying updates. This can add a short delay but avoids stale results.
 
+After an update operation, the installed-app and available-update lists are
+queried again, including when an update fails. If that refresh also fails, the
+unverified entries are cleared rather than being presented as current.
+
 ## Security and privilege model
 
 `manapak` relies on the Flatpak Python bindings and the Flatpak daemon. For user installs, no extra privileges are usually needed.

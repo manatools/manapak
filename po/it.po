@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manapak 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:09+0100\n"
+"POT-Creation-Date: 2026-12-23 15:10+0100\n"
 "PO-Revision-Date: 2026-11-21 10:55+0100\n"
 "Last-Translator: Angelo Naselli <anaselli@linux.it>\n"
 "Language-Team: none\n"
@@ -32,13 +32,13 @@ msgstr ""
 msgid "Manage Flatpak updates through the Flatpak Python API."
 msgstr "Gestisce gli aggiornamenti Flatpak tramite l'API Python di Flatpak."
 
-#: manapak/app.py:98 manapak/ui.py:377
+#: manapak/app.py:98 manapak/ui.py:408
 msgid "Runtime"
 msgstr "Ambiente di esecuzione"
 
 #: manapak/app.py:101
 msgid "User interface backend:"
-msgstr ""
+msgstr "Backend dell'interfaccia utente:"
 
 #: manapak/app.py:114
 msgid "Developers"
@@ -163,7 +163,7 @@ msgstr "Vista"
 msgid "Only updates"
 msgstr "Solo aggiornamenti"
 
-#: manapak/ui.py:118 manapak/ui.py:433
+#: manapak/ui.py:118 manapak/ui.py:464
 msgid "All applications"
 msgstr "Tutte le applicazioni"
 
@@ -181,29 +181,29 @@ msgstr "ID applicazione"
 
 #: manapak/ui.py:128
 msgid "Ref type"
-msgstr ""
+msgstr "Tipo di riferimento"
 
 #: manapak/ui.py:129
 msgid "Current Version"
 msgstr "Versione attuale"
 
-#: manapak/ui.py:130 manapak/ui.py:374
+#: manapak/ui.py:130 manapak/ui.py:405
 msgid "Branch"
 msgstr "Ramo"
 
 #: manapak/ui.py:131
 msgid "Scope"
-msgstr ""
+msgstr "Ambito"
 
 #: manapak/ui.py:132
 msgid "Partial"
-msgstr ""
+msgstr "Parziale"
 
-#: manapak/ui.py:133 manapak/ui.py:382
+#: manapak/ui.py:133 manapak/ui.py:413
 msgid "Update available"
 msgstr "Aggiornamento disponibile"
 
-#: manapak/ui.py:145 manapak/ui.py:349 manapak/ui.py:452
+#: manapak/ui.py:145 manapak/ui.py:373 manapak/ui.py:483
 msgid "Idle"
 msgstr "Inattivo"
 
@@ -289,105 +289,120 @@ msgstr "L'applicazione selezionata non ha aggiornamenti disponibili."
 msgid "Available updates: %(count)d"
 msgstr "Aggiornamenti disponibili: %(count)d"
 
-#: manapak/ui.py:299
+#: manapak/ui.py:301
 #, python-format
 msgid "Updating %(app)s..."
 msgstr "Aggiornamento di %(app)s..."
 
-#: manapak/ui.py:306
+#: manapak/ui.py:308
 #, python-format
 msgid "Update completed for %(app)s."
 msgstr "Aggiornamento completato per %(app)s."
 
-#: manapak/ui.py:307
+#: manapak/ui.py:312
 msgid "Refreshing updates list..."
 msgstr "Aggiornamento dell'elenco..."
 
-#: manapak/ui.py:331
+#: manapak/ui.py:319
+msgid ""
+"The Flatpak catalog could not be refreshed; clearing possibly stale entries."
+msgstr ""
+"Impossibile aggiornare il catalogo Flatpak; le voci potenzialmente obsolete "
+"verranno rimosse."
+
+#: manapak/ui.py:325
+#, python-format
+msgid ""
+"Update failed: %(update)s. Refreshing the catalog also failed: %(refresh)s"
+msgstr ""
+"Aggiornamento non riuscito: %(update)s. Anche l'aggiornamento del catalogo "
+"non è riuscito: %(refresh)s"
+
+#: manapak/ui.py:353
 msgid "No updates available."
 msgstr "Nessun aggiornamento disponibile."
 
-#: manapak/ui.py:333
+#: manapak/ui.py:357
 msgid "Unknown error"
 msgstr "Errore sconosciuto"
 
-#: manapak/ui.py:334
+#: manapak/ui.py:358
 #, python-format
 msgid "Error: %(error)s"
 msgstr "Errore: %(error)s"
 
-#: manapak/ui.py:335
+#: manapak/ui.py:359
 msgid "Error"
 msgstr "Errore"
 
-#: manapak/ui.py:336
+#: manapak/ui.py:360
 msgid "Flatpak error"
 msgstr "Errore Flatpak"
 
-#: manapak/ui.py:349
+#: manapak/ui.py:373
 msgid "Ready"
 msgstr "Pronto"
 
-#: manapak/ui.py:360
+#: manapak/ui.py:391
 msgid "Update"
 msgstr "Aggiorna"
 
-#: manapak/ui.py:361
+#: manapak/ui.py:392
 msgid "Information"
 msgstr "Informazioni"
 
-#: manapak/ui.py:372
+#: manapak/ui.py:403
 msgid "Application"
 msgstr "Applicazione"
 
-#: manapak/ui.py:373
+#: manapak/ui.py:404
 msgid "Installed version"
 msgstr "Versione installata"
 
-#: manapak/ui.py:375
+#: manapak/ui.py:406
 msgid "Architecture"
 msgstr "Architettura"
 
-#: manapak/ui.py:376
+#: manapak/ui.py:407
 msgid "Origin"
 msgstr "Origine"
 
-#: manapak/ui.py:378
+#: manapak/ui.py:409
 msgid "SDK"
 msgstr "SDK"
 
-#: manapak/ui.py:379
+#: manapak/ui.py:410
 msgid "Base app"
 msgstr "Applicazione base"
 
-#: manapak/ui.py:380
+#: manapak/ui.py:411
 msgid "Installed commit"
 msgstr "Commit installato"
 
-#: manapak/ui.py:381
+#: manapak/ui.py:412
 msgid "Available commit"
 msgstr "Commit disponibile"
 
-#: manapak/ui.py:382 manapak/ui.py:400 manapak/ui.py:423
+#: manapak/ui.py:413 manapak/ui.py:431 manapak/ui.py:454
 msgid "No"
 msgstr "No"
 
-#: manapak/ui.py:382 manapak/ui.py:400 manapak/ui.py:423
+#: manapak/ui.py:413 manapak/ui.py:431 manapak/ui.py:454
 msgid "Yes"
 msgstr "Sì"
 
-#: manapak/ui.py:458 manapak/ui.py:466
+#: manapak/ui.py:489 manapak/ui.py:497
 msgid "manapak error"
 msgstr "Errore di manapak"
 
 #: share/applications/org.mageia.manapak.desktop:3
 msgid "ManaTools manapak"
-msgstr ""
+msgstr "ManaTools manapak"
 
 #: share/applications/org.mageia.manapak.desktop:5
 msgid "Manage Flatpak application updates"
-msgstr ""
+msgstr "Gestisci gli aggiornamenti delle applicazioni Flatpak"
 
 #: share/applications/org.mageia.manapak.desktop:11
 msgid "flatpak;updates;packages;manatools;"
-msgstr ""
+msgstr "flatpak;aggiornamenti;pacchetti;manatools;"

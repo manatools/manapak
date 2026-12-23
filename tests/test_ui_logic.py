@@ -11,6 +11,9 @@ Author:  Angelo Naselli <anaselli@linux.it>
 '''
 from __future__ import annotations
 
+import queue
+from types import SimpleNamespace
+
 import manapak.ui as ui_module
 from manapak.flatpak_api import FlatpakAppDetails
 from manapak.ui import ApplicationInformationDialog, ManapakDialog
@@ -46,6 +49,17 @@ class _FakeTable:
 
     def selectedItem(self):
         return self._row
+
+
+class _FakeUpdateTable:
+    def __init__(self):
+        self.rows = []
+
+    def deleteAllItems(self):
+        self.rows.clear()
+
+    def addItem(self, item):
+        self.rows.append(item)
 
 
 def test_selected_updatable_app_ids_filters_non_updatable():
@@ -127,3 +141,86 @@ def test_show_error_once_suppresses_duplicate_popups(monkeypatch):
     dialog._show_error_once("same failure")
 
     assert len(calls) == 1
+
+
+def test_update_failure_refreshes_catalog_before_error_is_queued():
+    remaining_update = SimpleNamespace(app_id="org.example.Remaining")
+
+    class FakeManager:
+        def update_app(self, app_id, status_callback=None):
+            raise RuntimeError("transaction failed")
+
+        def get_installed_apps(self):
+            return [SimpleNamespace(app_id="org.example.Installed")]
+
+        def check_updates(self):
+            return [remaining_update]
+
+    dialog = object.__new__(ManapakDialog)
+    dialog._queue = queue.Queue()
+    dialog._stop_event = SimpleNamespace(is_set=lambda: False)
+    dialog._manager = FakeManager()
+
+    dialog._thread_entry(
+        "update_selected",
+        dialog._worker_update_selected,
+        (["org.example.Failed"],),
+    )
+    events = []
+    while not dialog._queue.empty():
+        events.append(dialog._queue.get_nowait())
+
+    catalog_index = next(i for i, event in enumerate(events) if event["type"] == "catalog_data")
+    error_index = next(i for i, event in enumerate(events) if event["type"] == "error")
+    assert catalog_index < error_index
+    assert events[catalog_index]["installed_apps"][0].app_id == "org.example.Installed"
+    assert events[catalog_index]["update_apps"] == [remaining_update]
+
+
+def test_update_and_catalog_refresh_failures_report_both_errors():
+    class FakeManager:
+        def update_app(self, app_id, status_callback=None):
+            raise RuntimeError("transaction failed")
+
+        def get_installed_apps(self):
+            raise RuntimeError("catalog unavailable")
+
+    dialog = object.__new__(ManapakDialog)
+    dialog._queue = queue.Queue()
+    dialog._stop_event = SimpleNamespace(is_set=lambda: False)
+    dialog._manager = FakeManager()
+
+    dialog._thread_entry(
+        "update_selected",
+        dialog._worker_update_selected,
+        (["org.example.Failed"],),
+    )
+    events = []
+    while not dialog._queue.empty():
+        events.append(dialog._queue.get_nowait())
+
+    unavailable_index = next(i for i, event in enumerate(events) if event["type"] == "catalog_unavailable")
+    error_index = next(i for i, event in enumerate(events) if event["type"] == "error")
+    assert unavailable_index < error_index
+    assert "transaction failed" in events[error_index]["message"]
+    assert "catalog unavailable" in events[error_index]["message"]
+
+
+def test_catalog_refresh_failure_invalidates_stale_rows():
+    dialog = object.__new__(ManapakDialog)
+    dialog._installed_rows = [SimpleNamespace(app_id="org.example.Old")]
+    dialog._update_rows = [SimpleNamespace(app_id="org.example.Old")]
+    dialog._update_ids = {"org.example.Old"}
+    dialog._show_updates_only = True
+    dialog._apps_table = _FakeUpdateTable()
+    dialog._update_button = SimpleNamespace(setEnabled=lambda enabled: None)
+    dialog._pending_tasks = 0
+    dialog._append_log = lambda message: None
+    dialog._fill_table = lambda rows: dialog._apps_table.rows.extend(rows)
+
+    dialog._invalidate_catalog("catalog refresh failed")
+
+    assert dialog._installed_rows == []
+    assert dialog._update_rows == []
+    assert dialog._update_ids == set()
+    assert dialog._current_rows == []
