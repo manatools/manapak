@@ -1,3 +1,8 @@
 ManaPak
 =====================
+1.0.1 
+- Fixed info on apps to be updated when an error occurred during updating
+- Fixed AboutDialog when manapak is running as dnfdragora-updater plugin
+- Added used backend information into runtime metadata (AboutDialog)
+
 1.0.0 First release
