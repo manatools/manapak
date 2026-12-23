@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manapak 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 10:34+0100\n"
+"POT-Creation-Date: 2026-12-23 14:09+0100\n"
 "PO-Revision-Date: 2026-11-21 10:55+0100\n"
 "Last-Translator: Angelo Naselli <anaselli@linux.it>\n"
 "Language-Team: none\n"
@@ -32,39 +32,43 @@ msgstr ""
 msgid "Manage Flatpak updates through the Flatpak Python API."
 msgstr "Gestisce gli aggiornamenti Flatpak tramite l'API Python di Flatpak."
 
-#: manapak/app.py:105
-msgid "Developers"
-msgstr "Sviluppatori"
-
-#: manapak/app.py:111
-msgid "Project Links"
-msgstr "Collegamenti al progetto"
-
-#: manapak/app.py:116 manapak/ui.py:377
+#: manapak/app.py:98 manapak/ui.py:377
 msgid "Runtime"
 msgstr "Ambiente di esecuzione"
 
-#: manapak/app.py:135
+#: manapak/app.py:101
+msgid "User interface backend:"
+msgstr ""
+
+#: manapak/app.py:114
+msgid "Developers"
+msgstr "Sviluppatori"
+
+#: manapak/app.py:120
+msgid "Project Links"
+msgstr "Collegamenti al progetto"
+
+#: manapak/app.py:141
 msgid "Enable console logging."
 msgstr "Abilita il log sulla console."
 
-#: manapak/app.py:136
+#: manapak/app.py:142
 msgid "Write log entries to PATHNAME instead of the console."
 msgstr "Scrive le voci di log in PATHNAME invece che sulla console."
 
-#: manapak/app.py:137
+#: manapak/app.py:143
 msgid "Enable debug logging."
 msgstr "Abilita il log di debug."
 
-#: manapak/app.py:138
+#: manapak/app.py:144
 msgid "Use Flatpak user installation instead of system installation."
 msgstr "Usa l'installazione Flatpak utente invece di quella di sistema."
 
-#: manapak/app.py:163
+#: manapak/app.py:169
 msgid "Unable to start manapak"
 msgstr "Impossibile avviare manapak"
 
-#: manapak/app.py:165
+#: manapak/app.py:171
 #, python-format
 msgid ""
 "The application could not be started safely.\n"

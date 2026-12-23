@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manapak 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 10:34+0100\n"
+"POT-Creation-Date: 2026-12-23 14:09+0100\n"
 "PO-Revision-Date: 2026-11-29 10:24+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -16,10 +16,10 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != 11 "
-"? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > "
-"14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || (n % 100"
-" >=11 && n % 100 <=14 )) ? 2: 3);\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != "
+"11 ? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % "
+"100 > 14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || "
+"(n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
 "X-Generator: Lokalize 25.12.1\n"
 
 #: manapak/__init__.py:31 manapak/ui.py:71
@@ -39,41 +39,45 @@ msgstr ""
 "Керування оновленнями пакунків Flatpak за допомогою програмного інтерфейсу "
 "Python Flatpak."
 
-#: manapak/app.py:105
-msgid "Developers"
-msgstr "Розробники"
-
-#: manapak/app.py:111
-msgid "Project Links"
-msgstr "Посилання на проєкт"
-
-#: manapak/app.py:116 manapak/ui.py:377
+#: manapak/app.py:98 manapak/ui.py:377
 msgid "Runtime"
 msgstr "Динамічний"
 
-#: manapak/app.py:135
+#: manapak/app.py:101
+msgid "User interface backend:"
+msgstr ""
+
+#: manapak/app.py:114
+msgid "Developers"
+msgstr "Розробники"
+
+#: manapak/app.py:120
+msgid "Project Links"
+msgstr "Посилання на проєкт"
+
+#: manapak/app.py:141
 msgid "Enable console logging."
 msgstr "Увімкнути ведення журналу консолі."
 
-#: manapak/app.py:136
+#: manapak/app.py:142
 msgid "Write log entries to PATHNAME instead of the console."
 msgstr "Записувати журналу до PATHNAME замість консолі."
 
-#: manapak/app.py:137
+#: manapak/app.py:143
 msgid "Enable debug logging."
 msgstr "Увімкнути ведення журналу діагностики."
 
-#: manapak/app.py:138
+#: manapak/app.py:144
 msgid "Use Flatpak user installation instead of system installation."
 msgstr ""
 "Використовувати встановлені користувачем Flatpak, а не встановлені на рівні "
 "системи."
 
-#: manapak/app.py:163
+#: manapak/app.py:169
 msgid "Unable to start manapak"
 msgstr "Не вдалося запустити manapak"
 
-#: manapak/app.py:165
+#: manapak/app.py:171
 #, python-format
 msgid ""
 "The application could not be started safely.\n"
@@ -395,5 +399,4 @@ msgstr "Керування оновленнями програм у Flatpak"
 
 #: share/applications/org.mageia.manapak.desktop:11
 msgid "flatpak;updates;packages;manatools;"
-msgstr ""
-"flatpak;updates;packages;manatools;флетпак;оновлення;пакунки;манатулс;"
+msgstr "flatpak;updates;packages;manatools;флетпак;оновлення;пакунки;манатулс;"

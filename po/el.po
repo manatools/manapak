@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manapak 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 10:34+0100\n"
+"POT-Creation-Date: 2026-12-23 14:09+0100\n"
 "PO-Revision-Date: 2026-11-21 16:57+0000\n"
 "Last-Translator: Dimitrios Glentadakis <dglent@free.fr>, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/MageiaLinux/teams/9361/el/)\n"
@@ -37,41 +37,45 @@ msgstr ""
 msgid "Manage Flatpak updates through the Flatpak Python API."
 msgstr "Διαχείριση ενημερώσεων Flatpak μέσω του API Python του Flatpak."
 
-#: manapak/app.py:105
-msgid "Developers"
-msgstr "Δημιουργοί"
-
-#: manapak/app.py:111
-msgid "Project Links"
-msgstr "Σύνδεσμοι έργου"
-
-#: manapak/app.py:116 manapak/ui.py:377
+#: manapak/app.py:98 manapak/ui.py:377
 msgid "Runtime"
 msgstr "Περιβάλλον εκτέλεσης"
 
-#: manapak/app.py:135
+#: manapak/app.py:101
+msgid "User interface backend:"
+msgstr ""
+
+#: manapak/app.py:114
+msgid "Developers"
+msgstr "Δημιουργοί"
+
+#: manapak/app.py:120
+msgid "Project Links"
+msgstr "Σύνδεσμοι έργου"
+
+#: manapak/app.py:141
 msgid "Enable console logging."
 msgstr "Ενεργοποίηση της καταγραφής στην κονσόλα."
 
-#: manapak/app.py:136
+#: manapak/app.py:142
 msgid "Write log entries to PATHNAME instead of the console."
 msgstr "Εγγραφή καταχωρίσεων καταγραφής στο PATHNAME αντί για την κονσόλα."
 
-#: manapak/app.py:137
+#: manapak/app.py:143
 msgid "Enable debug logging."
 msgstr "Ενεργοποίηση της καταγραφής για αποσφαλμάτωση."
 
-#: manapak/app.py:138
+#: manapak/app.py:144
 msgid "Use Flatpak user installation instead of system installation."
 msgstr ""
 "Χρήση της εγκατάστασης Flatpak του χρήστη στη θέση της εγκατάστασης του "
 "συστήματος."
 
-#: manapak/app.py:163
+#: manapak/app.py:169
 msgid "Unable to start manapak"
 msgstr "Αδυναμία εκκίνησης του manapak"
 
-#: manapak/app.py:165
+#: manapak/app.py:171
 #, python-format
 msgid ""
 "The application could not be started safely.\n"

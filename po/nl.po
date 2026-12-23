@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manapak 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 10:34+0100\n"
+"POT-Creation-Date: 2026-12-23 14:09+0100\n"
 "PO-Revision-Date: 2026-11-21 16:57+0000\n"
 "Last-Translator: Marc Laan, 2026\n"
 "Language-Team: Dutch (https://app.transifex.com/MageiaLinux/teams/9361/nl/)\n"
@@ -41,41 +41,45 @@ msgstr ""
 msgid "Manage Flatpak updates through the Flatpak Python API."
 msgstr "Beheer Flatpak-herzieningen via de Flatpak Python API."
 
-#: manapak/app.py:105
-msgid "Developers"
-msgstr "Ontwikkelaars"
-
-#: manapak/app.py:111
-msgid "Project Links"
-msgstr "Project-links"
-
-#: manapak/app.py:116 manapak/ui.py:377
+#: manapak/app.py:98 manapak/ui.py:377
 msgid "Runtime"
 msgstr "Runtime"
 
-#: manapak/app.py:135
+#: manapak/app.py:101
+msgid "User interface backend:"
+msgstr ""
+
+#: manapak/app.py:114
+msgid "Developers"
+msgstr "Ontwikkelaars"
+
+#: manapak/app.py:120
+msgid "Project Links"
+msgstr "Project-links"
+
+#: manapak/app.py:141
 msgid "Enable console logging."
 msgstr "Logboekregistratie voor console inschakelen."
 
-#: manapak/app.py:136
+#: manapak/app.py:142
 msgid "Write log entries to PATHNAME instead of the console."
 msgstr "Schrijf logvermeldingen naar PADNAAM, in plaats van naar de console. "
 
-#: manapak/app.py:137
+#: manapak/app.py:143
 msgid "Enable debug logging."
 msgstr "Schakel het logboek in voor fout-opsporing."
 
-#: manapak/app.py:138
+#: manapak/app.py:144
 msgid "Use Flatpak user installation instead of system installation."
 msgstr ""
 "Gebruik de gebruikersinstallatie van Flatpak, in plaats van de  systeem-"
 "installatie."
 
-#: manapak/app.py:163
+#: manapak/app.py:169
 msgid "Unable to start manapak"
 msgstr "Niet in staat manapak te starten"
 
-#: manapak/app.py:165
+#: manapak/app.py:171
 #, python-format
 msgid ""
 "The application could not be started safely.\n"

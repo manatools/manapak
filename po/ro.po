@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manapak 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 10:34+0100\n"
+"POT-Creation-Date: 2026-12-23 14:09+0100\n"
 "PO-Revision-Date: 2026-11-21 16:57+0000\n"
 "Last-Translator: Aurelian R, 2026\n"
 "Language-Team: Romanian (https://app.transifex.com/MageiaLinux/teams/9361/"
@@ -42,41 +42,45 @@ msgstr ""
 "Gestionează actualizările Flatpak prin intermediul API-ului Python pentru "
 "Flatpak."
 
-#: manapak/app.py:105
-msgid "Developers"
-msgstr "Dezvoltatori"
-
-#: manapak/app.py:111
-msgid "Project Links"
-msgstr "Linkuri de proiect"
-
-#: manapak/app.py:116 manapak/ui.py:377
+#: manapak/app.py:98 manapak/ui.py:377
 msgid "Runtime"
 msgstr "Timp de execuție"
 
-#: manapak/app.py:135
+#: manapak/app.py:101
+msgid "User interface backend:"
+msgstr ""
+
+#: manapak/app.py:114
+msgid "Developers"
+msgstr "Dezvoltatori"
+
+#: manapak/app.py:120
+msgid "Project Links"
+msgstr "Linkuri de proiect"
+
+#: manapak/app.py:141
 msgid "Enable console logging."
 msgstr "Activează înregistrarea în consolă."
 
-#: manapak/app.py:136
+#: manapak/app.py:142
 msgid "Write log entries to PATHNAME instead of the console."
 msgstr "Scrie intrările de jurnal în PATHNAME, în loc de consolă."
 
-#: manapak/app.py:137
+#: manapak/app.py:143
 msgid "Enable debug logging."
 msgstr "Activează înregistrarea jurnalelor de depanare."
 
-#: manapak/app.py:138
+#: manapak/app.py:144
 msgid "Use Flatpak user installation instead of system installation."
 msgstr ""
 "Utilizați instalarea Flatpak la nivel de utilizator, în locul instalării la "
 "nivel de sistem."
 
-#: manapak/app.py:163
+#: manapak/app.py:169
 msgid "Unable to start manapak"
 msgstr "Nu se poate porni manapak"
 
-#: manapak/app.py:165
+#: manapak/app.py:171
 #, python-format
 msgid ""
 "The application could not be started safely.\n"
