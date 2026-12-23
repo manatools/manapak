@@ -54,6 +54,21 @@ def test_configure_logging_debug_level_stream():
     _reset_root_logger()
 
 
+def test_runtime_about_information_includes_framework_and_backend(monkeypatch):
+    monkeypatch.setattr(app_module, "_python_manatools_version", lambda: "0.99.6")
+    monkeypatch.setattr(
+        app_module.MUI.YUI,
+        "backend_name",
+        lambda: "gtk",
+        raising=False,
+    )
+
+    information = app_module._runtime_about_information()
+
+    assert "<b>python-manatools:</b> 0.99.6" in information
+    assert "<b>User interface backend:</b> gtk" in information
+
+
 def test_main_reports_startup_failure(monkeypatch):
     class BrokenDialog:
         def __init__(self, **kwargs):
