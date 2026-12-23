@@ -4,7 +4,7 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.poetry]
 name = "manapak"
-version = "1.0.0"
+version = "1.0.1"
 description = "Flatpak updates manager using the Flatpak Python API and manatools.aui"
 authors = ["Angelo Naselli <anaselli@linux.it>"]
 license = "GPL-3.0-or-later"
