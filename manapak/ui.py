@@ -199,6 +199,33 @@ class ManapakDialog(basedialog.BaseDialog):
 
     def _on_about(self):
         try:
+            app = MUI.YUI.app()
+            metadata_fields = (
+                "application_name",
+                "version",
+                "license",
+                "description",
+                "authors",
+                "credits",
+                "information",
+                "logo",
+            )
+            previous_metadata = {field: getattr(app, field) for field in metadata_fields}
+        except Exception:
+            logger.exception("Unable to read application metadata")
+            self._show_error(_("Unable to open About. See the application log for details."))
+            return
+
+        icon_unavailable = object()
+        try:
+            previous_icon = app.applicationIcon()
+        except Exception:
+            previous_icon = icon_unavailable
+
+        try:
+            from .app import _configure_application_metadata
+
+            _configure_application_metadata()
             ui_common.AboutDialog(
                 dialog_mode=ui_common.AboutDialogMode.TABBED,
                 size={"width": 640, "height": 360},
@@ -206,6 +233,17 @@ class ManapakDialog(basedialog.BaseDialog):
         except Exception:
             logger.exception("Unable to open About dialog")
             self._show_error(_("Unable to open About. See the application log for details."))
+        finally:
+            for field, value in previous_metadata.items():
+                try:
+                    setattr(app, field, value)
+                except Exception:
+                    logger.exception("Unable to restore application metadata field %s", field)
+            if previous_icon is not icon_unavailable:
+                try:
+                    app.setApplicationIcon(previous_icon)
+                except Exception:
+                    logger.exception("Unable to restore application icon after About dialog")
 
     def _on_update_selected(self):
         app_ids = self._collect_update_targets()

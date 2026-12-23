@@ -91,6 +91,8 @@ python -m manapak --ncurses
 
 The bottom action row provides Help and About dialogs. Application metadata, the SVG
 logo and project links are registered with the active `manatools.aui` backend.
+When opened as a dnfdragora plugin, About temporarily uses manapak's metadata and
+restores the host application's metadata when closed.
 
 ## Translations
 

@@ -14,6 +14,7 @@ from __future__ import annotations
 import queue
 from types import SimpleNamespace
 
+import manapak.app as app_module
 import manapak.ui as ui_module
 from manapak.flatpak_api import FlatpakAppDetails
 from manapak.ui import ApplicationInformationDialog, ManapakDialog
@@ -141,6 +142,62 @@ def test_show_error_once_suppresses_duplicate_popups(monkeypatch):
     dialog._show_error_once("same failure")
 
     assert len(calls) == 1
+
+
+def test_about_uses_manapak_metadata_and_restores_host_metadata(monkeypatch):
+    class FakeApp:
+        application_name = "Host application"
+        version = "host-version"
+        license = "host-license"
+        description = "Host description"
+        authors = "Host authors"
+        credits = "Host credits"
+        information = "Host information"
+        logo = "host-logo"
+
+        def __init__(self):
+            self.icon = "host-icon"
+
+        def applicationIcon(self):
+            return self.icon
+
+        def setApplicationIcon(self, icon):
+            self.icon = icon
+
+    app = FakeApp()
+    monkeypatch.setattr(ui_module.MUI.YUI, "app", lambda: app)
+    monkeypatch.setattr(app_module.MUI.YUI, "backend_name", lambda: "qt", raising=False)
+    about_metadata = {}
+
+    def show_about(**kwargs):
+        about_metadata.update(
+            {field: getattr(app, field) for field in (
+                "application_name",
+                "version",
+                "license",
+                "description",
+                "authors",
+                "credits",
+                "information",
+                "logo",
+            )}
+        )
+        about_metadata["icon"] = app.icon
+
+    monkeypatch.setattr(ui_module.ui_common, "AboutDialog", show_about)
+
+    dialog = object.__new__(ManapakDialog)
+    dialog._on_about()
+
+    assert about_metadata["application_name"] == app_module._(app_module.APP_DISPLAY_NAME)
+    assert about_metadata["credits"] == ""
+    assert about_metadata["logo"] == app_module.APP_ICON_PATH
+    assert about_metadata["icon"] == app_module.APP_ICON_NAME
+    assert "python-manatools:" in about_metadata["information"]
+    assert app.application_name == "Host application"
+    assert app.credits == "Host credits"
+    assert app.logo == "host-logo"
+    assert app.icon == "host-icon"
 
 
 def test_update_failure_refreshes_catalog_before_error_is_queued():

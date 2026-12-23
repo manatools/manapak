@@ -116,6 +116,7 @@ def _configure_application_metadata() -> None:
         f"<li>Angelo Naselli ({author_email})</li>"
         "</ul>"
     )
+    app.credits = ""
     app.information = (
         f"<h3>{_('Project Links')}</h3>"
         "<ul>"
