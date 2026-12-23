@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manapak 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:09+0100\n"
+"POT-Creation-Date: 2026-12-23 17:38+0100\n"
 "PO-Revision-Date: 2026-11-29 10:24+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -39,7 +39,7 @@ msgstr ""
 "Керування оновленнями пакунків Flatpak за допомогою програмного інтерфейсу "
 "Python Flatpak."
 
-#: manapak/app.py:98 manapak/ui.py:377
+#: manapak/app.py:98 manapak/ui.py:446
 msgid "Runtime"
 msgstr "Динамічний"
 
@@ -51,33 +51,33 @@ msgstr ""
 msgid "Developers"
 msgstr "Розробники"
 
-#: manapak/app.py:120
+#: manapak/app.py:121
 msgid "Project Links"
 msgstr "Посилання на проєкт"
 
-#: manapak/app.py:141
+#: manapak/app.py:142
 msgid "Enable console logging."
 msgstr "Увімкнути ведення журналу консолі."
 
-#: manapak/app.py:142
+#: manapak/app.py:143
 msgid "Write log entries to PATHNAME instead of the console."
 msgstr "Записувати журналу до PATHNAME замість консолі."
 
-#: manapak/app.py:143
+#: manapak/app.py:144
 msgid "Enable debug logging."
 msgstr "Увімкнути ведення журналу діагностики."
 
-#: manapak/app.py:144
+#: manapak/app.py:145
 msgid "Use Flatpak user installation instead of system installation."
 msgstr ""
 "Використовувати встановлені користувачем Flatpak, а не встановлені на рівні "
 "системи."
 
-#: manapak/app.py:169
+#: manapak/app.py:170
 msgid "Unable to start manapak"
 msgstr "Не вдалося запустити manapak"
 
-#: manapak/app.py:171
+#: manapak/app.py:172
 #, python-format
 msgid ""
 "The application could not be started safely.\n"
@@ -173,7 +173,7 @@ msgstr "Перегляд"
 msgid "Only updates"
 msgstr "Лише оновлення"
 
-#: manapak/ui.py:118 manapak/ui.py:433
+#: manapak/ui.py:118 manapak/ui.py:502
 msgid "All applications"
 msgstr "Усі програми"
 
@@ -197,7 +197,7 @@ msgstr "Тип посилання"
 msgid "Current Version"
 msgstr "Поточна версія"
 
-#: manapak/ui.py:130 manapak/ui.py:374
+#: manapak/ui.py:130 manapak/ui.py:443
 msgid "Branch"
 msgstr "Гілка"
 
@@ -209,11 +209,11 @@ msgstr "Область"
 msgid "Partial"
 msgstr "Часткове"
 
-#: manapak/ui.py:133 manapak/ui.py:382
+#: manapak/ui.py:133 manapak/ui.py:451
 msgid "Update available"
 msgstr "Доступне оновлення"
 
-#: manapak/ui.py:145 manapak/ui.py:349 manapak/ui.py:452
+#: manapak/ui.py:145 manapak/ui.py:411 manapak/ui.py:521
 msgid "Idle"
 msgstr "Бездіяльність"
 
@@ -271,121 +271,132 @@ msgstr "Програму запущено. Завантаження оновле
 msgid "Unable to open Help. See the application log for details."
 msgstr "Не вдалося відкрити довідку. Докладніше про це у журналі програми."
 
-#: manapak/ui.py:208
+#: manapak/ui.py:216 manapak/ui.py:235
 msgid "Unable to open About. See the application log for details."
 msgstr ""
 "Не вдалося відкрити вікно «Про програму». Докладніше про це у журналі "
 "програми."
 
-#: manapak/ui.py:213
+#: manapak/ui.py:251
 msgid "No updates available"
 msgstr "Немає доступних оновлень"
 
-#: manapak/ui.py:213
+#: manapak/ui.py:251
 msgid "There are no applications with updates available right now."
 msgstr "Зараз програм з доступними оновленнями немає."
 
-#: manapak/ui.py:236
+#: manapak/ui.py:274
 msgid "No update for selected app"
 msgstr "Немає оновлень для вибраної програми"
 
-#: manapak/ui.py:236
+#: manapak/ui.py:274
 msgid "The selected application has no available update."
 msgstr "У вибраної програми немає доступних оновлень."
 
-#: manapak/ui.py:291
+#: manapak/ui.py:329
 #, python-format
 msgid "Available updates: %(count)d"
 msgstr "Доступні оновлення: %(count)d"
 
-#: manapak/ui.py:299
+#: manapak/ui.py:339
 #, python-format
 msgid "Updating %(app)s..."
 msgstr "Оновлення %(app)s..."
 
-#: manapak/ui.py:306
+#: manapak/ui.py:346
 #, python-format
 msgid "Update completed for %(app)s."
 msgstr "Оновлення завершено для %(app)s."
 
-#: manapak/ui.py:307
+#: manapak/ui.py:350
 msgid "Refreshing updates list..."
 msgstr "Освіження списку оновлень..."
 
-#: manapak/ui.py:331
+#: manapak/ui.py:357
+msgid ""
+"The Flatpak catalog could not be refreshed; clearing possibly stale entries."
+msgstr ""
+
+#: manapak/ui.py:363
+#, python-format
+msgid ""
+"Update failed: %(update)s. Refreshing the catalog also failed: %(refresh)s"
+msgstr ""
+
+#: manapak/ui.py:391
 msgid "No updates available."
 msgstr "Немає доступних оновлень."
 
-#: manapak/ui.py:333
+#: manapak/ui.py:395
 msgid "Unknown error"
 msgstr "Невідома помилка"
 
-#: manapak/ui.py:334
+#: manapak/ui.py:396
 #, python-format
 msgid "Error: %(error)s"
 msgstr "Помилка: %(error)s"
 
-#: manapak/ui.py:335
+#: manapak/ui.py:397
 msgid "Error"
 msgstr "Помилка"
 
-#: manapak/ui.py:336
+#: manapak/ui.py:398
 msgid "Flatpak error"
 msgstr "Помилка Flatpak"
 
-#: manapak/ui.py:349
+#: manapak/ui.py:411
 msgid "Ready"
 msgstr "Готово"
 
-#: manapak/ui.py:360
+#: manapak/ui.py:429
 msgid "Update"
 msgstr "Оновлення"
 
-#: manapak/ui.py:361
+#: manapak/ui.py:430
 msgid "Information"
 msgstr "ВІдомості"
 
-#: manapak/ui.py:372
+#: manapak/ui.py:441
 msgid "Application"
 msgstr "Програма"
 
-#: manapak/ui.py:373
+#: manapak/ui.py:442
 msgid "Installed version"
 msgstr "Встановлена версія"
 
-#: manapak/ui.py:375
+#: manapak/ui.py:444
 msgid "Architecture"
 msgstr "Архітектура"
 
-#: manapak/ui.py:376
+#: manapak/ui.py:445
 msgid "Origin"
 msgstr "Походження"
 
-#: manapak/ui.py:378
+#: manapak/ui.py:447
 msgid "SDK"
 msgstr "SDK"
 
-#: manapak/ui.py:379
+#: manapak/ui.py:448
 msgid "Base app"
 msgstr "Базова програма"
 
-#: manapak/ui.py:380
+#: manapak/ui.py:449
 msgid "Installed commit"
 msgstr "Встановлений внесок"
 
-#: manapak/ui.py:381
+#: manapak/ui.py:450
 msgid "Available commit"
 msgstr "Доступний внесок"
 
-#: manapak/ui.py:382 manapak/ui.py:400 manapak/ui.py:423
+#: manapak/ui.py:451 manapak/ui.py:469 manapak/ui.py:492
 msgid "No"
 msgstr "Ні"
 
-#: manapak/ui.py:382 manapak/ui.py:400 manapak/ui.py:423
+#: manapak/ui.py:451 manapak/ui.py:469 manapak/ui.py:492
 msgid "Yes"
 msgstr "Так"
 
-#: manapak/ui.py:458 manapak/ui.py:466
+#: manapak/ui.py:527 manapak/ui.py:535
 msgid "manapak error"
 msgstr "Помилка manapak"
 

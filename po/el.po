@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manapak 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:09+0100\n"
+"POT-Creation-Date: 2026-12-23 17:38+0100\n"
 "PO-Revision-Date: 2026-11-21 16:57+0000\n"
 "Last-Translator: Dimitrios Glentadakis <dglent@free.fr>, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/MageiaLinux/teams/9361/el/)\n"
@@ -37,7 +37,7 @@ msgstr ""
 msgid "Manage Flatpak updates through the Flatpak Python API."
 msgstr "Διαχείριση ενημερώσεων Flatpak μέσω του API Python του Flatpak."
 
-#: manapak/app.py:98 manapak/ui.py:377
+#: manapak/app.py:98 manapak/ui.py:446
 msgid "Runtime"
 msgstr "Περιβάλλον εκτέλεσης"
 
@@ -49,33 +49,33 @@ msgstr ""
 msgid "Developers"
 msgstr "Δημιουργοί"
 
-#: manapak/app.py:120
+#: manapak/app.py:121
 msgid "Project Links"
 msgstr "Σύνδεσμοι έργου"
 
-#: manapak/app.py:141
+#: manapak/app.py:142
 msgid "Enable console logging."
 msgstr "Ενεργοποίηση της καταγραφής στην κονσόλα."
 
-#: manapak/app.py:142
+#: manapak/app.py:143
 msgid "Write log entries to PATHNAME instead of the console."
 msgstr "Εγγραφή καταχωρίσεων καταγραφής στο PATHNAME αντί για την κονσόλα."
 
-#: manapak/app.py:143
+#: manapak/app.py:144
 msgid "Enable debug logging."
 msgstr "Ενεργοποίηση της καταγραφής για αποσφαλμάτωση."
 
-#: manapak/app.py:144
+#: manapak/app.py:145
 msgid "Use Flatpak user installation instead of system installation."
 msgstr ""
 "Χρήση της εγκατάστασης Flatpak του χρήστη στη θέση της εγκατάστασης του "
 "συστήματος."
 
-#: manapak/app.py:169
+#: manapak/app.py:170
 msgid "Unable to start manapak"
 msgstr "Αδυναμία εκκίνησης του manapak"
 
-#: manapak/app.py:171
+#: manapak/app.py:172
 #, python-format
 msgid ""
 "The application could not be started safely.\n"
@@ -175,7 +175,7 @@ msgstr "Προβολή"
 msgid "Only updates"
 msgstr "Μόνο ενημερώσεις"
 
-#: manapak/ui.py:118 manapak/ui.py:433
+#: manapak/ui.py:118 manapak/ui.py:502
 msgid "All applications"
 msgstr "Όλες οι εφαρμογές"
 
@@ -199,7 +199,7 @@ msgstr "Τύπος αναφοράς"
 msgid "Current Version"
 msgstr "Τρέχουσα έκδοση"
 
-#: manapak/ui.py:130 manapak/ui.py:374
+#: manapak/ui.py:130 manapak/ui.py:443
 msgid "Branch"
 msgstr "Κλάδος"
 
@@ -211,11 +211,11 @@ msgstr "Επίπεδο εγκατάστασης"
 msgid "Partial"
 msgstr "Μερική εγκατάσταση"
 
-#: manapak/ui.py:133 manapak/ui.py:382
+#: manapak/ui.py:133 manapak/ui.py:451
 msgid "Update available"
 msgstr "Διαθέσιμη ενημέρωση"
 
-#: manapak/ui.py:145 manapak/ui.py:349 manapak/ui.py:452
+#: manapak/ui.py:145 manapak/ui.py:411 manapak/ui.py:521
 msgid "Idle"
 msgstr "Σε αδράνεια"
 
@@ -276,121 +276,132 @@ msgstr ""
 "Αδυναμία ανοίγματος της βοήθειας. Δείτε την καταγραφή της εφαρμογής για "
 "λεπτομέρειες."
 
-#: manapak/ui.py:208
+#: manapak/ui.py:216 manapak/ui.py:235
 msgid "Unable to open About. See the application log for details."
 msgstr ""
 "Αδυναμία ανοίγματος του διαλόγου «Σχετικά». Δείτε την καταγραφή της "
 "εφαρμογής για λεπτομέρειες."
 
-#: manapak/ui.py:213
+#: manapak/ui.py:251
 msgid "No updates available"
 msgstr "Δεν υπάρχουν διαθέσιμες ενημερώσεις"
 
-#: manapak/ui.py:213
+#: manapak/ui.py:251
 msgid "There are no applications with updates available right now."
 msgstr "Αυτή τη στιγμή δεν υπάρχουν εφαρμογές με διαθέσιμες ενημερώσεις."
 
-#: manapak/ui.py:236
+#: manapak/ui.py:274
 msgid "No update for selected app"
 msgstr "Καμία ενημέρωση για την επιλεγμένη εφαρμογή"
 
-#: manapak/ui.py:236
+#: manapak/ui.py:274
 msgid "The selected application has no available update."
 msgstr "Δεν υπάρχει διαθέσιμη ενημέρωση για την επιλεγμένη εφαρμογή."
 
-#: manapak/ui.py:291
+#: manapak/ui.py:329
 #, python-format
 msgid "Available updates: %(count)d"
 msgstr "Διαθέσιμες ενημερώσεις: %(count)d"
 
-#: manapak/ui.py:299
+#: manapak/ui.py:339
 #, python-format
 msgid "Updating %(app)s..."
 msgstr "Ενημέρωση της εφαρμογής %(app)s..."
 
-#: manapak/ui.py:306
+#: manapak/ui.py:346
 #, python-format
 msgid "Update completed for %(app)s."
 msgstr "Ολοκληρώθηκε η ενημέρωση της εφαρμογής %(app)s."
 
-#: manapak/ui.py:307
+#: manapak/ui.py:350
 msgid "Refreshing updates list..."
 msgstr "Ανανέωση του καταλόγου ενημερώσεων..."
 
-#: manapak/ui.py:331
+#: manapak/ui.py:357
+msgid ""
+"The Flatpak catalog could not be refreshed; clearing possibly stale entries."
+msgstr ""
+
+#: manapak/ui.py:363
+#, python-format
+msgid ""
+"Update failed: %(update)s. Refreshing the catalog also failed: %(refresh)s"
+msgstr ""
+
+#: manapak/ui.py:391
 msgid "No updates available."
 msgstr "Δεν υπάρχουν διαθέσιμες ενημερώσεις."
 
-#: manapak/ui.py:333
+#: manapak/ui.py:395
 msgid "Unknown error"
 msgstr "Άγνωστο σφάλμα"
 
-#: manapak/ui.py:334
+#: manapak/ui.py:396
 #, python-format
 msgid "Error: %(error)s"
 msgstr "Σφάλμα: %(error)s"
 
-#: manapak/ui.py:335
+#: manapak/ui.py:397
 msgid "Error"
 msgstr "Σφάλμα"
 
-#: manapak/ui.py:336
+#: manapak/ui.py:398
 msgid "Flatpak error"
 msgstr "Σφάλμα Flatpak"
 
-#: manapak/ui.py:349
+#: manapak/ui.py:411
 msgid "Ready"
 msgstr "Έτοιμο"
 
-#: manapak/ui.py:360
+#: manapak/ui.py:429
 msgid "Update"
 msgstr "Ενημέρωση"
 
-#: manapak/ui.py:361
+#: manapak/ui.py:430
 msgid "Information"
 msgstr "Πληροφορίες"
 
-#: manapak/ui.py:372
+#: manapak/ui.py:441
 msgid "Application"
 msgstr "Εφαρμογή"
 
-#: manapak/ui.py:373
+#: manapak/ui.py:442
 msgid "Installed version"
 msgstr "Εγκατεστημένη έκδοση"
 
-#: manapak/ui.py:375
+#: manapak/ui.py:444
 msgid "Architecture"
 msgstr "Αρχιτεκτονική"
 
-#: manapak/ui.py:376
+#: manapak/ui.py:445
 msgid "Origin"
 msgstr "Προέλευση"
 
-#: manapak/ui.py:378
+#: manapak/ui.py:447
 msgid "SDK"
 msgstr "SDK"
 
-#: manapak/ui.py:379
+#: manapak/ui.py:448
 msgid "Base app"
 msgstr "Εφαρμογή βάσης"
 
-#: manapak/ui.py:380
+#: manapak/ui.py:449
 msgid "Installed commit"
 msgstr "Εγκατεστημένη υποβολή"
 
-#: manapak/ui.py:381
+#: manapak/ui.py:450
 msgid "Available commit"
 msgstr "Διαθέσιμη υποβολή"
 
-#: manapak/ui.py:382 manapak/ui.py:400 manapak/ui.py:423
+#: manapak/ui.py:451 manapak/ui.py:469 manapak/ui.py:492
 msgid "No"
 msgstr "Όχι"
 
-#: manapak/ui.py:382 manapak/ui.py:400 manapak/ui.py:423
+#: manapak/ui.py:451 manapak/ui.py:469 manapak/ui.py:492
 msgid "Yes"
 msgstr "Ναι"
 
-#: manapak/ui.py:458 manapak/ui.py:466
+#: manapak/ui.py:527 manapak/ui.py:535
 msgid "manapak error"
 msgstr "Σφάλμα του manapak"
 

@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: manapak 1.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-23 14:09+0100\n"
+"POT-Creation-Date: 2026-12-23 17:38+0100\n"
 "PO-Revision-Date: 2026-11-21 16:57+0000\n"
 "Last-Translator: Marc Laan, 2026\n"
 "Language-Team: Dutch (https://app.transifex.com/MageiaLinux/teams/9361/nl/)\n"
@@ -41,7 +41,7 @@ msgstr ""
 msgid "Manage Flatpak updates through the Flatpak Python API."
 msgstr "Beheer Flatpak-herzieningen via de Flatpak Python API."
 
-#: manapak/app.py:98 manapak/ui.py:377
+#: manapak/app.py:98 manapak/ui.py:446
 msgid "Runtime"
 msgstr "Runtime"
 
@@ -53,33 +53,33 @@ msgstr ""
 msgid "Developers"
 msgstr "Ontwikkelaars"
 
-#: manapak/app.py:120
+#: manapak/app.py:121
 msgid "Project Links"
 msgstr "Project-links"
 
-#: manapak/app.py:141
+#: manapak/app.py:142
 msgid "Enable console logging."
 msgstr "Logboekregistratie voor console inschakelen."
 
-#: manapak/app.py:142
+#: manapak/app.py:143
 msgid "Write log entries to PATHNAME instead of the console."
 msgstr "Schrijf logvermeldingen naar PADNAAM, in plaats van naar de console. "
 
-#: manapak/app.py:143
+#: manapak/app.py:144
 msgid "Enable debug logging."
 msgstr "Schakel het logboek in voor fout-opsporing."
 
-#: manapak/app.py:144
+#: manapak/app.py:145
 msgid "Use Flatpak user installation instead of system installation."
 msgstr ""
 "Gebruik de gebruikersinstallatie van Flatpak, in plaats van de  systeem-"
 "installatie."
 
-#: manapak/app.py:169
+#: manapak/app.py:170
 msgid "Unable to start manapak"
 msgstr "Niet in staat manapak te starten"
 
-#: manapak/app.py:171
+#: manapak/app.py:172
 #, python-format
 msgid ""
 "The application could not be started safely.\n"
@@ -180,7 +180,7 @@ msgstr "View"
 msgid "Only updates"
 msgstr "Alleen herzieningen"
 
-#: manapak/ui.py:118 manapak/ui.py:433
+#: manapak/ui.py:118 manapak/ui.py:502
 msgid "All applications"
 msgstr "Alle programma's"
 
@@ -204,7 +204,7 @@ msgstr "Ref type"
 msgid "Current Version"
 msgstr "Huidige Versie"
 
-#: manapak/ui.py:130 manapak/ui.py:374
+#: manapak/ui.py:130 manapak/ui.py:443
 msgid "Branch"
 msgstr "Branch"
 
@@ -216,11 +216,11 @@ msgstr "Domein"
 msgid "Partial"
 msgstr "Gedeeltelijk"
 
-#: manapak/ui.py:133 manapak/ui.py:382
+#: manapak/ui.py:133 manapak/ui.py:451
 msgid "Update available"
 msgstr "Herziening beschikbaar"
 
-#: manapak/ui.py:145 manapak/ui.py:349 manapak/ui.py:452
+#: manapak/ui.py:145 manapak/ui.py:411 manapak/ui.py:521
 msgid "Idle"
 msgstr "Inactief"
 
@@ -279,119 +279,130 @@ msgstr "Programma gestart. Flatpak-herzieningen worden geladen..."
 msgid "Unable to open Help. See the application log for details."
 msgstr "Niet in staat Help te openen. Zie het programmalogboek voor details."
 
-#: manapak/ui.py:208
+#: manapak/ui.py:216 manapak/ui.py:235
 msgid "Unable to open About. See the application log for details."
 msgstr "Niet in staat About te openen. Zie het programma-logboek voor details."
 
-#: manapak/ui.py:213
+#: manapak/ui.py:251
 msgid "No updates available"
 msgstr "Geen herzieningen beschikbaar"
 
-#: manapak/ui.py:213
+#: manapak/ui.py:251
 msgid "There are no applications with updates available right now."
 msgstr "Er zijn geen programma's met herzieningen beschikbaar op dit moment."
 
-#: manapak/ui.py:236
+#: manapak/ui.py:274
 msgid "No update for selected app"
 msgstr "Geen herziening beschikbaar voor de gekozen app"
 
-#: manapak/ui.py:236
+#: manapak/ui.py:274
 msgid "The selected application has no available update."
 msgstr "Het gekozen programma heeft geen beschikbare herziening."
 
-#: manapak/ui.py:291
+#: manapak/ui.py:329
 #, python-format
 msgid "Available updates: %(count)d"
 msgstr "Beschikbare herzieningen: %(count)d"
 
-#: manapak/ui.py:299
+#: manapak/ui.py:339
 #, python-format
 msgid "Updating %(app)s..."
 msgstr "Bijwerken %(app)s..."
 
-#: manapak/ui.py:306
+#: manapak/ui.py:346
 #, python-format
 msgid "Update completed for %(app)s."
 msgstr "Herziening voltooid voor %(app)s."
 
-#: manapak/ui.py:307
+#: manapak/ui.py:350
 msgid "Refreshing updates list..."
 msgstr "De herzieningenlijst verversen..."
 
-#: manapak/ui.py:331
+#: manapak/ui.py:357
+msgid ""
+"The Flatpak catalog could not be refreshed; clearing possibly stale entries."
+msgstr ""
+
+#: manapak/ui.py:363
+#, python-format
+msgid ""
+"Update failed: %(update)s. Refreshing the catalog also failed: %(refresh)s"
+msgstr ""
+
+#: manapak/ui.py:391
 msgid "No updates available."
 msgstr "Geen herzieningen beschikbaar."
 
-#: manapak/ui.py:333
+#: manapak/ui.py:395
 msgid "Unknown error"
 msgstr "Onbekende fout"
 
-#: manapak/ui.py:334
+#: manapak/ui.py:396
 #, python-format
 msgid "Error: %(error)s"
 msgstr "Fout: %(error)s"
 
-#: manapak/ui.py:335
+#: manapak/ui.py:397
 msgid "Error"
 msgstr "Fout"
 
-#: manapak/ui.py:336
+#: manapak/ui.py:398
 msgid "Flatpak error"
 msgstr "Flatpak-fout"
 
-#: manapak/ui.py:349
+#: manapak/ui.py:411
 msgid "Ready"
 msgstr "Klaar"
 
-#: manapak/ui.py:360
+#: manapak/ui.py:429
 msgid "Update"
 msgstr "Bijwerken"
 
-#: manapak/ui.py:361
+#: manapak/ui.py:430
 msgid "Information"
 msgstr "Informatie"
 
-#: manapak/ui.py:372
+#: manapak/ui.py:441
 msgid "Application"
 msgstr "Programma"
 
-#: manapak/ui.py:373
+#: manapak/ui.py:442
 msgid "Installed version"
 msgstr "Geïnstalleerde versie"
 
-#: manapak/ui.py:375
+#: manapak/ui.py:444
 msgid "Architecture"
 msgstr "Architectuur"
 
-#: manapak/ui.py:376
+#: manapak/ui.py:445
 msgid "Origin"
 msgstr "Oorsprong"
 
-#: manapak/ui.py:378
+#: manapak/ui.py:447
 msgid "SDK"
 msgstr "SDK"
 
-#: manapak/ui.py:379
+#: manapak/ui.py:448
 msgid "Base app"
 msgstr "Basis-app"
 
-#: manapak/ui.py:380
+#: manapak/ui.py:449
 msgid "Installed commit"
 msgstr "Geïnstalleerde commit"
 
-#: manapak/ui.py:381
+#: manapak/ui.py:450
 msgid "Available commit"
 msgstr "Beschikbare commit"
 
-#: manapak/ui.py:382 manapak/ui.py:400 manapak/ui.py:423
+#: manapak/ui.py:451 manapak/ui.py:469 manapak/ui.py:492
 msgid "No"
 msgstr "Nee"
 
-#: manapak/ui.py:382 manapak/ui.py:400 manapak/ui.py:423
+#: manapak/ui.py:451 manapak/ui.py:469 manapak/ui.py:492
 msgid "Yes"
 msgstr "Ja"
 
-#: manapak/ui.py:458 manapak/ui.py:466
+#: manapak/ui.py:527 manapak/ui.py:535
 msgid "manapak error"
 msgstr "manapak-fout"
 
