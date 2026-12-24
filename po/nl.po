@@ -47,7 +47,7 @@ msgstr "Runtime"
 
 #: manapak/app.py:101
 msgid "User interface backend:"
-msgstr ""
+msgstr "Backend gebruikersomgeving."
 
 #: manapak/app.py:114
 msgid "Developers"
@@ -322,12 +322,16 @@ msgstr "De herzieningenlijst verversen..."
 msgid ""
 "The Flatpak catalog could not be refreshed; clearing possibly stale entries."
 msgstr ""
+"De Flatpak-catalogus kon niet worden ververst; mogelijk verouderde "
+"vermeldingen worden verwijderd."
 
 #: manapak/ui.py:363
 #, python-format
 msgid ""
 "Update failed: %(update)s. Refreshing the catalog also failed: %(refresh)s"
 msgstr ""
+"Update mislukt: %(update)s. Het vernieuwen van de catalogus is eveneens "
+"mislukt: %(refresh)s"
 
 #: manapak/ui.py:391
 msgid "No updates available."
