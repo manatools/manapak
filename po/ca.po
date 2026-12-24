@@ -46,7 +46,7 @@ msgstr "Versió d'execució"
 
 #: manapak/app.py:101
 msgid "User interface backend:"
-msgstr ""
+msgstr "Aplicació de fons de la interfície d'usuari:"
 
 #: manapak/app.py:114
 msgid "Developers"
