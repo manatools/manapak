@@ -324,12 +324,16 @@ msgstr "S'actualitza la llista d'actualitzacions..."
 msgid ""
 "The Flatpak catalog could not be refreshed; clearing possibly stale entries."
 msgstr ""
+"No s'ha pogut actualitzar el catàleg de Flatpak. Se suprimeixen entrades que "
+"podrien haver quedat obsoletes."
 
 #: manapak/ui.py:363
 #, python-format
 msgid ""
 "Update failed: %(update)s. Refreshing the catalog also failed: %(refresh)s"
 msgstr ""
+"L'actualització ha fallat: %(update)s. L'actualització del catàleg també ha "
+"fallat: %(refresh)s"
 
 #: manapak/ui.py:391
 msgid "No updates available."
