@@ -46,7 +46,7 @@ msgstr "Время выполнения"
 
 #: manapak/app.py:101
 msgid "User interface backend:"
-msgstr ""
+msgstr "Бэкенд пользовательского интерфейса:"
 
 #: manapak/app.py:114
 msgid "Developers"
@@ -311,12 +311,14 @@ msgstr "Обновление списка обновлений…"
 msgid ""
 "The Flatpak catalog could not be refreshed; clearing possibly stale entries."
 msgstr ""
+"Не удалось обновить каталог Flatpak; возможные устаревшие записи очищаются."
 
 #: manapak/ui.py:363
 #, python-format
 msgid ""
 "Update failed: %(update)s. Refreshing the catalog also failed: %(refresh)s"
 msgstr ""
+"Ошибка обновления: %(update)s. Обновить каталог также не удалось: %(refresh)s"
 
 #: manapak/ui.py:391
 msgid "No updates available."
