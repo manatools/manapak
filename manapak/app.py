@@ -158,6 +158,8 @@ def main(argv=None):
     _configure_logging(args)
 
     try:
+        if getattr(args, "full_screen", False):
+            MUI.YUI.app().setFullScreen(True)
         _configure_application_metadata()
         dialog = ManapakDialog(use_system_installation=not args.user_installation)
         dialog.run()

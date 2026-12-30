@@ -87,6 +87,10 @@ python -m manapak --qt
 python -m manapak --ncurses
 ```
 
+With a python-manatools version that supports full-screen mode, add
+`--full-screen` to open the GTK or Qt main window full-screen. Press F11 to
+toggle it. Ncurses and web leave full-screen control to the terminal or browser.
+
 ## About and Help
 
 The bottom action row provides Help and About dialogs. Application metadata, the SVG

@@ -15,6 +15,7 @@ import logging
 from argparse import Namespace
 
 import manapak.app as app_module
+import pytest
 from manapak.app import _configure_logging
 
 
@@ -82,3 +83,28 @@ def test_main_reports_startup_failure(monkeypatch):
     assert app_module.main(["--gtk"]) == 1
     assert reported
     assert "backend unavailable" in reported[0]["text"]
+
+
+@pytest.mark.parametrize("full_screen", [False, True])
+def test_main_applies_full_screen_before_opening_dialog(monkeypatch, full_screen):
+    calls = []
+
+    class Application:
+        def setFullScreen(self, enabled):
+            calls.append(("fullscreen", enabled))
+
+    class Dialog:
+        def __init__(self, **kwargs):
+            calls.append(("dialog", None))
+
+        def run(self):
+            pass
+
+    monkeypatch.setattr(app_module.MUI.YUI, "app", lambda: Application())
+    monkeypatch.setattr(app_module, "_configure_application_metadata", lambda: None)
+    monkeypatch.setattr(app_module, "_configure_logging", lambda args: None)
+    monkeypatch.setattr(app_module, "ManapakDialog", Dialog)
+    args = ["--qt"] + (["--full-screen"] if full_screen else [])
+
+    assert app_module.main(args) == 0
+    assert calls == ([("fullscreen", True)] if full_screen else []) + [("dialog", None)]
